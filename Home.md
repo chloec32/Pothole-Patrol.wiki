@@ -1,5 +1,7 @@
 Welcome to the Pothole-Patrol wiki!
 
+***
+
 
 - potholeReport ( 
   INT(10) **ReportID** NOT NULL PRIMARY KEY,    // Auto-assign count
